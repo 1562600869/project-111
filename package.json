@@ -1,0 +1,12 @@
+{
+  "name": "ios-safari-history-extractor",
+  "version": "1.0.0",
+  "description": "从 iTunes 备份提取 Safari 浏览器历史记录",
+  "main": "extract_safari_history.js",
+  "scripts": {
+    "start": "node extract_safari_history.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.10.0"
+  }
+}
